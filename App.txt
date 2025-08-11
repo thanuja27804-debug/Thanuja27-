@@ -1,0 +1,23 @@
+Taskboard Preview Wrapper
+=========================
+
+What this package contains:
+- index.html  : A simple page that embeds your Emergent preview URL in an iframe and links to it.
+- download_wget.sh : A small script that, when run on your computer, attempts to download a static snapshot of the page and its assets using wget (may fail for JS-heavy sites).
+- README.txt  : This file.
+
+Important notes:
+- The Emergent preview is JavaScript-rendered. This wrapper does NOT include the app's backend or the original source code.
+- To make a full static snapshot of the rendered app you must run the download_wget.sh script on your own computer (instructions below).
+- If you want me to prepare a fuller static capture, you'll need to run the provided wget command locally or provide the original project files/export from Emergent.
+
+How to use the included script (on your computer):
+1. Ensure you have 'wget' installed.
+   - Linux/macOS: usually preinstalled, or use your package manager.
+   - Windows: install WSL or use Chocolatey to install wget, or use Git Bash.
+2. In a terminal, run:
+   bash download_wget.sh
+3. That will create a folder named 'taskboard_snapshot' and then zip it as 'taskboard_snapshot.zip'.
+
+If you prefer, after running the script you can upload the created zip to GitHub or I can help you with the exact GitHub upload steps.
+
